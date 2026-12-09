@@ -13,11 +13,15 @@ import HomePrizesSection from "@/components/HomePrizesSection";
 import { TrustBar } from "@/components/TrustBar";
 import RaceCategories from "@/components/RaceCategories";
 import { HighlightsSection } from "@/components/HeighlightSection";
+import RaceDayBanner from "@/components/RaceDayBanner";
+import RaceWeekInfo from "@/components/RaceWeekInfo";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background font-['Montserrat']">
+      <RaceDayBanner />
       <Hero />
+      <RaceWeekInfo />
       <TrustBar />
       <RaceCategories />
       <RaceRouteSection />
