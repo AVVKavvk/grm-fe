@@ -104,6 +104,22 @@ function Prizes() {
                   <td className="border border-[#1A3A6B] px-4 py-2">₹7,000</td>
                   <td className="border border-[#1A3A6B] px-4 py-2">₹5,000</td>
                 </tr>
+                <tr>
+                  <td className="border border-[#1A3A6B] px-4 py-2">
+                    Ultra Veteran Men (70+)
+                  </td>
+                  <td className="border border-[#1A3A6B] px-4 py-2">₹9,000</td>
+                  <td className="border border-[#1A3A6B] px-4 py-2">₹7,000</td>
+                  <td className="border border-[#1A3A6B] px-4 py-2">₹5,000</td>
+                </tr>
+                <tr className="bg-[#122B55]">
+                  <td className="border border-[#1A3A6B] px-4 py-2">
+                    Ultra Veteran Women (65+)
+                  </td>
+                  <td className="border border-[#1A3A6B] px-4 py-2">₹9,000</td>
+                  <td className="border border-[#1A3A6B] px-4 py-2">₹7,000</td>
+                  <td className="border border-[#1A3A6B] px-4 py-2">₹5,000</td>
+                </tr>
               </tbody>
             </table>
           </div>
