@@ -42,7 +42,7 @@ const RaceDayBanner = () => {
     <div
       ref={ref}
       style={offset !== null ? { paddingTop: offset } : undefined}
-      className={`w-full bg-[#F47B20] text-white relative z-0 ${
+      className={`w-full bg-[#F47B20] text-white relative z-20 ${
         offset === null ? "pt-14 sm:pt-16" : ""
       }`}
     >
@@ -68,8 +68,8 @@ const RaceDayBanner = () => {
         <a
           href={ATHLETE_GUIDE_URL}
           target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center justify-center gap-2 shrink-0 bg-[#0B1E3D] hover:bg-[#1A3A6B] text-white font-head text-[0.7rem] font-bold tracking-[0.1em] uppercase px-4 py-2.5 rounded-[8px] transition-colors"
+          rel="noopener noreferrer"
+          className="relative z-30 inline-flex items-center justify-center gap-2 shrink-0 bg-[#0B1E3D] hover:bg-[#1A3A6B] text-white font-head text-[0.7rem] font-bold tracking-[0.1em] uppercase px-4 py-2.5 rounded-[8px] transition-colors cursor-pointer"
         >
           <Download className="w-4 h-4" />
           Download Athlete Guide (PDF)

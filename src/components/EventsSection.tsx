@@ -170,7 +170,7 @@ const EventsSection = () => {
       nextPrice: null as string | null,
       participants: "Open for all",
       description: "Family-friendly run with stunning coastal views",
-      isOpen: true,
+      isOpen: false,
       features: [
         "Participation Medal",
         "Event T-Shirt",
@@ -227,7 +227,7 @@ const EventsSection = () => {
           </span>
         </div>
 
-        <HomeAnnouncement />
+        {/* <HomeAnnouncement /> */}
       </div>
 
       {/* ── TWO EPIC EVENTS ── NAVY MID (Reordered in heroEvents array) */}

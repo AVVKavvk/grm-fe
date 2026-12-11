@@ -17,7 +17,7 @@ const racesData = [
       "Nourishment",
     ],
     isFeatured: false,
-    isOpen: true,
+    isOpen: false,
   },
   {
     dist: "10",
@@ -112,7 +112,7 @@ const RaceCategories = () => {
       <div className="w-full max-w-[1400px] mx-auto px-[5vw] xl:px-8">
         {/* Announcement Banner */}
 
-        <HomeAnnouncement />
+        {/* <HomeAnnouncement /> */}
 
         {/* Header Section */}
         <div className="text-center mb-12">

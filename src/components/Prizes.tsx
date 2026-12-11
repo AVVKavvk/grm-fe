@@ -464,6 +464,17 @@ function Prizes() {
             <p>Men: 65 years and above</p>
             <p>Women: 60 years and above</p>
           </div>
+
+          <div className="bg-[#1A3A6B] text-gray-100 p-4 rounded shadow-sm">
+            <p className="font-semibold text-lg mb-2">
+              Ultra Veteran Category:
+            </p>
+            <p>Men: 70 years and above</p>
+            <p>Women: 65 years and above</p>
+            <p className="text-sm italic text-gray-300 mt-2">
+              *Ultra Veteran Category is only offered for Full Marathon.
+            </p>
+          </div>
         </div>
       </section>
 

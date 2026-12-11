@@ -24,12 +24,12 @@ const Header = () => {
 
   return (
     <header className="fixed font-['Montserrat'] top-0 left-0 right-0 z-[500] md:h-[130px] h-[90px] flex items-center bg-[rgba(11,30,61,0.96)] backdrop-blur-[20px] border-b border-white/10 overflow-visible">
-      {/* Nav inner */}
-      <div className="w-full max-w-[1600px] mx-auto px-[5vw] xl:px-8 flex items-center justify-between gap-4">
+      {/* Nav inner: pointer-events-none lets clicks below the 130px bar reach RaceDayBanner */}
+      <div className="w-full max-w-[1600px] mx-auto px-[5vw] xl:px-8 flex items-center justify-between gap-4 pointer-events-none">
         {/* Left: SKF Logo & Text */}
         <Link
           to="/"
-          className="flex items-center gap-[0.9rem] shrink-0 relative"
+          className="flex items-center gap-[0.9rem] shrink-0 relative pointer-events-auto"
         >
           <img
             src={skfLogo}
@@ -48,7 +48,7 @@ const Header = () => {
         </Link>
 
         {/* Center: Desktop nav links (Hidden on Phones/Tablets) */}
-        <nav className="hidden lg:flex items-center gap-[0.3rem] list-none">
+        <nav className="hidden lg:flex items-center gap-[0.3rem] list-none pointer-events-auto">
           {navItems.map((item) => {
             const isActive = location.pathname === item.link;
             return (
@@ -73,12 +73,13 @@ const Header = () => {
         </nav>
 
         {/* Right actions: Reg Button, Vasco Logo, Hamburger */}
-        <div className="flex items-center gap-[1rem] shrink-0">
+        <div className="flex items-center gap-[1rem] shrink-0 pointer-events-auto">
           {/* Desktop Register Button (Hidden on Mobile) */}
           <div className="hidden lg:block">
             <a
               href="https://ifinish.in/running/SKF_2026"
               target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center justify-center bg-[#F47B20] text-[0.92rem] font-bold tracking-[0.06em] uppercase px-[1.8rem] py-[1rem] rounded-[8px] text-white hover:bg-[#F47B20]/90 transition-all duration-150"
             >
               Register Now
@@ -109,7 +110,7 @@ const Header = () => {
 
       {/* Mobile drawer (Toggled by Hamburger) */}
       {isMenuOpen && (
-        <nav className="lg:hidden absolute top-[130px] left-0 right-0 bg-[rgba(11,30,61,0.98)] border-b border-white/10 px-[5vw] py-4 shadow-2xl">
+        <nav className="lg:hidden absolute top-[90px] md:top-[130px] left-0 right-0 bg-[rgba(11,30,61,0.98)] border-b border-white/10 px-[5vw] py-4 shadow-2xl">
           <div className="flex flex-col gap-1">
             {navItems.map((item) => {
               const isActive = location.pathname === item.link;
@@ -139,6 +140,7 @@ const Header = () => {
               <a
                 href="https://ifinish.in/running/SKF_2026"
                 target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setIsMenuOpen(false)}
                 className="w-full flex items-center justify-center bg-[#F47B20] text-[0.92rem] font-bold tracking-[0.06em] uppercase px-[1.8rem] py-[1rem] rounded-[8px] text-white hover:bg-[#F47B20]/90 transition-all duration-150"
               >
