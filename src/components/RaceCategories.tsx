@@ -1,15 +1,15 @@
 import React, { useEffect, useRef, useState } from "react";
 import HomeAnnouncement from "./HomeAnnouncement";
 
-const REGISTER_URL = "https://ifinish.in/running/SKF_2026";
+const REGISTER_URL = "https://ifinish.in/running/skf_2027";
 
 const racesData = [
   {
     dist: "5",
     unit: "Kilometres",
     name: "Fun Run",
-    price: "₹1000",
-    scratchedPrice: null,
+    price: "₹800",
+    scratchedPrice: "₹1,600",
     features: [
       "Participation Medal",
       "Event T-Shirt",
@@ -17,14 +17,14 @@ const racesData = [
       "Nourishment",
     ],
     isFeatured: false,
-    isOpen: false,
+    isOpen: true,
   },
   {
     dist: "10",
     unit: "Kilometres",
     name: "Timed Run",
-    price: "₹2,000",
-    scratchedPrice: null,
+    price: "₹1,000",
+    scratchedPrice: "₹2,000",
     features: [
       "Finisher Medal",
       "Event T-Shirt",
@@ -33,14 +33,14 @@ const racesData = [
       "Nourishment",
     ],
     isFeatured: false,
-    isOpen: false,
+    isOpen: true,
   },
   {
     dist: "21",
     unit: "Kilometres",
     name: "Half Marathon",
-    price: "₹3,000",
-    scratchedPrice: null,
+    price: "₹1,500",
+    scratchedPrice: "₹3,000",
     features: [
       "Finisher Medal",
       "Tech T-Shirt",
@@ -49,14 +49,14 @@ const racesData = [
       "Nourishment",
     ],
     isFeatured: true,
-    isOpen: false,
+    isOpen: true,
   },
   {
     dist: "32",
     unit: "Kilometres",
     name: "20 Miler",
-    price: "₹3,500",
-    scratchedPrice: null,
+    price: "₹1,750",
+    scratchedPrice: "₹3,500",
     features: [
       "Finisher Medal",
       "Tech T-Shirt",
@@ -65,14 +65,14 @@ const racesData = [
       "Nourishment",
     ],
     isFeatured: false,
-    isOpen: false,
+    isOpen: true,
   },
   {
     dist: "42",
     unit: "Kilometres",
     name: "Full Marathon",
-    price: "₹4,000",
-    scratchedPrice: null,
+    price: "₹2,000",
+    scratchedPrice: "₹4,000",
     features: [
       "Finisher Medal",
       "Tech T-Shirt",
@@ -82,7 +82,7 @@ const racesData = [
       "Required Eligibility Submission",
     ],
     isFeatured: false,
-    isOpen: false,
+    isOpen: true,
   },
 ];
 
@@ -117,7 +117,7 @@ const RaceCategories = () => {
         {/* Header Section */}
         <div className="text-center mb-12">
           <span className="inline-block font-head text-[0.68rem] font-bold tracking-[0.22em] uppercase text-[#F47B20] mb-3">
-            Race Categories
+            Race Categories · 2027 Edition
           </span>
           <h2 className="font-head text-[clamp(1.8rem,3.5vw,2.8rem)] font-extrabold leading-[1.15] text-[#0B1E3D]">
             Choose Your Distance
@@ -127,6 +127,9 @@ const RaceCategories = () => {
             Five certified distances for every runner — from first-timers to
             elite. All on Goa's stunning Zuari River course.
           </p>
+          <div className="mt-4 inline-flex items-center gap-2 bg-[#D62828]/10 text-[#D62828] border border-[#D62828]/20 font-head text-[0.72rem] font-bold tracking-[0.1em] uppercase px-4 py-2 rounded-full">
+            🏷️ Early Bird · 50% Off — Limited Slots
+          </div>
         </div>
 
         {/* Grid Section */}
@@ -145,13 +148,16 @@ const RaceCategories = () => {
               {/* Badge for Featured */}
               {race.isFeatured && (
                 <div
-                  className={`absolute top-[-2px] right-5 text-white font-head text-[0.62rem] font-bold tracking-[0.12em] uppercase px-3 py-1 rounded-b-[6px] ${
-                    race.isOpen ? "bg-[#F47B20]" : "bg-[#D62828]"
-                  }`}
+                  className={`absolute top-[-2px] right-5 text-white font-head text-[0.62rem] font-bold tracking-[0.12em] uppercase px-3 py-1 rounded-b-[6px] bg-[#F47B20]`}
                 >
-                  {race.isOpen ? "Most Popular" : "Closed"}
+                  Most Popular
                 </div>
               )}
+
+              {/* 50% OFF badge — always shown */}
+              <div className="absolute top-[-2px] left-5 bg-[#D62828] text-white font-head text-[0.6rem] font-bold tracking-[0.1em] uppercase px-2.5 py-1 rounded-b-[6px]">
+                50% Off
+              </div>
 
               {/* Distance & Name */}
               <div

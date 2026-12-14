@@ -1,7 +1,7 @@
 import React from "react";
 import { CheckCircle2 } from "lucide-react";
 
-const REGISTER_URL = "https://ifinish.in/running/SKF_2026";
+const REGISTER_URL = "https://ifinish.in/running/skf_2027";
 
 const HomeAnnouncement = () => {
   return (

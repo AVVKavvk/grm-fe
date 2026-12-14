@@ -37,7 +37,7 @@ const CdUnit = ({ n, u }: { n: number; u: string }) => (
 
 const Hero = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const { days, hrs, min, sec } = useCountdown("2026-12-13T06:00:00");
+  const { days, hrs, min, sec } = useCountdown("2027-12-12T06:00:00");
 
   return (
     <section className="relative  font-['Montserrat'] min-h-screen flex items-end overflow-hidden md:pt-[70px] pt-[80px]">
@@ -76,15 +76,15 @@ const Hero = () => {
         {/* Pre-line */}
         <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
           <span className="inline-block bg-white/10 border border-white/20 mt-6 md:mt-0 text-white font-['Montserrat'] text-[0.8rem] font-bold tracking-[0.16em] uppercase px-3 py-1 rounded-full">
-            16th Edition · Dec 13, 2026
+            17th Edition · 12 Dec 2027
           </span>
 
           <div className="w-px hidden md:block h-[18px] bg-white/40" />
 
           <div className="flex items-center gap-4">
-            <span className="font-['Montserrat'] text-[0.72rem] font-semibold tracking-[0.10em] uppercase text-white/80">
-              AIMS Certified
-            </span>
+          <span className="font-['Montserrat'] text-[0.72rem] font-semibold tracking-[0.10em] uppercase text-white/80">
+                AIMS Certified
+              </span>
             <div className="w-px  h-[18px] bg-white/40" />
 
             <span className="font-['Montserrat'] text-[0.72rem] font-semibold tracking-[0.10em] uppercase text-white/80">
@@ -119,11 +119,11 @@ const Hero = () => {
           {/* Actions */}
           <div className="flex items-stretch font-['Montserrat'] gap-3 flex-wrap">
             <a
-              href="https://ifinish.in/running/SKF_2026"
+              href="https://ifinish.in/running/skf_2027"
               target="_blank"
               className="flex items-center justify-center bg-[#F47B20] text-[0.92rem] font-bold tracking-[0.06em] uppercase px-[1.8rem] py-[1rem] rounded-[8px] text-white hover:bg-[#F47B20]/90 transition-all duration-150"
             >
-              Register Now
+              Register Now — 2027
             </a>
 
             <Link
@@ -164,7 +164,7 @@ const Hero = () => {
               </div>
 
               <div className="font-['Montserrat'] text-[1.15rem] md:text-[1.35rem] font-black text-white">
-                Sunday, <span className="text-[#F47B20]">13 December 2026</span>
+                Coming in <span className="text-[#F47B20]">Sunday, 12 December 2027</span>
               </div>
             </div>
           </div>

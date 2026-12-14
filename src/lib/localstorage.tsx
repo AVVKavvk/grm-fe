@@ -73,7 +73,7 @@ export const getSourceConfig = (source: string) => {
     default:
       return {
         name: "Direct",
-        redirectUrl: "https://ifinish.in/running/SKF_2026",
+        redirectUrl: "https://ifinish.in/running/skf_2027",
         carbLoadingLink: "https://www.ifinish.in/entertainment/skfppa",
       };
   }

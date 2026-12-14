@@ -26,7 +26,7 @@ const EventsSection = () => {
     {
       name: "The Marathon Experience",
       description: "5 distances to choose from",
-      date: "Dec 13, 2026",
+      date: "Dec 12, 2027",
       icon: Trophy,
       gradient: "from-blue-500 to-purple-600",
       link: "#marathon",
@@ -47,12 +47,11 @@ const EventsSection = () => {
       distance: "42 KM",
       startTime: "04:00 AM",
       cutOffTime: "6 Hours",
-      price: "₹4,000", // Updated Costing
-      // nextPrice: "₹4,000",
-      nextPrice: null as string | null,
+      price: "₹2,000",
+      nextPrice: "₹4,000" as string | null,
       participants: "18+ years",
       description: "The ultimate challenge along Goa's most scenic route",
-      isOpen: false,
+      isOpen: true,
       features: [
         "Finisher Medal",
         "Tech T-Shirt",
@@ -81,13 +80,12 @@ const EventsSection = () => {
       distance: "32 KM",
       startTime: "04:30 AM",
       cutOffTime: "5 Hours",
-      price: "₹3,500", // Updated Costing
-      // nextPrice: "₹3,500",
-      nextPrice: null as string | null,
+      price: "₹1,750",
+      nextPrice: "₹3,500" as string | null,
       participants: "18+ years",
       description:
         "A challenging distance for experienced runners on most scenic route",
-      isOpen: false,
+      isOpen: true,
       features: [
         "Finisher Medal",
         "Tech T-Shirt",
@@ -110,12 +108,11 @@ const EventsSection = () => {
       distance: "21 KM",
       startTime: "05:30 AM",
       cutOffTime: "3.5 Hours",
-      price: "₹3,000", // Updated Costing
-      // nextPrice: "₹3,000",
-      nextPrice: null as string | null,
+      price: "₹1,500",
+      nextPrice: "₹3,000" as string | null,
       participants: "18+ years",
       description: "Perfect for intermediate runners seeking a challenge",
-      isOpen: false,
+      isOpen: true,
       features: [
         "Finisher Medal",
         "Tech T-Shirt",
@@ -138,12 +135,11 @@ const EventsSection = () => {
       distance: "10 KM",
       startTime: "06:15 AM",
       cutOffTime: "90 Minutes",
-      price: "₹2,000", // Updated Costing
-      // nextPrice: "₹2,000",
-      nextPrice: null as string | null,
+      price: "₹1,000",
+      nextPrice: "₹2,000" as string | null,
       participants: "16+ years",
       description: "Ideal for beginners and fitness enthusiasts",
-      isOpen: false,
+      isOpen: true,
       features: [
         "Finisher Medal",
         "Event T-Shirt",
@@ -166,11 +162,11 @@ const EventsSection = () => {
       distance: "5 KM",
       startTime: "08:00 AM",
       cutOffTime: "60 Minutes",
-      price: "₹1000", // Updated Costing
-      nextPrice: null as string | null,
+      price: "₹800",
+      nextPrice: "₹1,600" as string | null,
       participants: "Open for all",
       description: "Family-friendly run with stunning coastal views",
-      isOpen: false,
+      isOpen: true,
       features: [
         "Participation Medal",
         "Event T-Shirt",
@@ -220,14 +216,12 @@ const EventsSection = () => {
     <section id="events" className="font-['Open_Sans']">
       {/* ── REGISTRATION UPDATE ── #0B1E3D navy */}
       <div className="bg-[#0B1E3D] pt-28 md:pt-36 mb-10 px-[5vw] text-center">
-        <div className="inline-flex items-center gap-2 bg-[#F47B20]/15 text-[#FF9748] px-5 py-2 rounded-full mb-6 border border-[#F47B20]/30">
-          <AlertTriangle className="w-4 h-4" />
+        <div className="inline-flex items-center gap-2 bg-[#1B9E4B]/15 text-[#4ADE80] px-5 py-2 rounded-full mb-6 border border-[#1B9E4B]/30">
+          <CheckCircle className="w-4 h-4" />
           <span className="font-['Montserrat'] font-bold text-xs tracking-[0.18em] uppercase">
-            Registration Update
+            Registrations Open · 2027 Edition
           </span>
         </div>
-
-        {/* <HomeAnnouncement /> */}
       </div>
 
       {/* ── TWO EPIC EVENTS ── NAVY MID (Reordered in heroEvents array) */}
@@ -297,17 +291,20 @@ const EventsSection = () => {
                         {event.distance}
                       </div>
                     </div>
-                    <div className="flex flex-col items-end">
-                      <div className="font-['Montserrat'] font-black text-2xl text-[#F47B20] text-right">
+                    <div className="flex flex-col items-end gap-1">
+                      {event.nextPrice && (
+                        <span className="font-['Montserrat'] text-[0.8rem] font-semibold text-[#8899aa] line-through leading-none">
+                          {event.nextPrice}
+                        </span>
+                      )}
+                      <div className="font-['Montserrat'] font-black text-2xl text-[#F47B20] leading-none">
                         {event.price}
                       </div>
-                      <div className="font-['Montserrat'] font-black text-2xl text-[#F47B20] text-right">
-                        {event.nextPrice && (
-                          <span className="font-head text-[1rem] font-semibold text-[#8899aa] line-through">
-                            {event.nextPrice}
-                          </span>
-                        )}
-                      </div>
+                      {event.nextPrice && (
+                        <span className="inline-block bg-[#D62828] text-white font-['Montserrat'] text-[0.6rem] font-bold tracking-[0.1em] uppercase px-2 py-0.5 rounded-full leading-none">
+                          50% Off
+                        </span>
+                      )}
                     </div>
                   </div>
 

@@ -35,7 +35,7 @@ const RaceWeekInfo = () => {
         {/* Header */}
         <div className="text-center mb-10">
           <span className="inline-block font-head text-[0.68rem] font-bold tracking-[0.22em] uppercase text-[#F47B20] mb-3">
-            Sunday, 13 December 2026
+            Sunday, 12 December 2027
           </span>
           <h2 className="font-head text-[clamp(1.8rem,3.5vw,2.8rem)] font-extrabold leading-[1.15] text-[#0B1E3D]">
             Race Week Information
@@ -93,7 +93,7 @@ const RaceWeekInfo = () => {
             <h3 className="font-head text-base font-extrabold text-[#0B1E3D]">
               Flag-off Times{" "}
               <span className="font-semibold text-[#8899aa]">
-                (Sunday, 13 Dec)
+                (Sunday, 12 Dec)
               </span>
             </h3>
           </div>

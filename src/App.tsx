@@ -2,10 +2,10 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Routes, Route, useLocation } from "react-router-dom";
+import { lazy, Suspense, useEffect, useState } from "react";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Header from "@/components/Header";
-import { lazy, Suspense, useEffect, useState } from "react";
 import Loader from "./components/Loader";
 import ScrollToTop from "./components/ScrollToTop";
 import { initGA, logPageView } from "@/lib/analytics";
@@ -59,7 +59,6 @@ const App = () => {
       <ScrollToTop />
       <Toaster />
       <Sonner />
-      {/* <AnnouncementBanner /> */}
       <Header />
       <div className="">
         <Routes>
@@ -206,12 +205,12 @@ const App = () => {
       {/* Fixed Bottom Mobile Register Button (Hidden on Desktop) */}
       <div className="fixed lg:hidden bottom-0 left-0 right-0 z-[500] bg-[rgba(11,30,61,0.96)] backdrop-blur-[20px] border-t border-white/10 px-[5vw] py-4 pb-6">
         <a
-          href="https://ifinish.in/running/SKF_2026"
+          href="https://ifinish.in/running/skf_2027"
           target="_blank"
           rel="noreferrer"
           className="flex w-full items-center justify-center bg-[#F47B20] text-[0.95rem] font-bold tracking-[0.06em] uppercase px-[1.8rem] py-[1rem] rounded-[8px] text-white hover:bg-[#F47B20]/90 transition-all duration-150 shadow-[0_0_20px_rgba(244,123,32,0.3)]"
         >
-          Register Now
+          Register Now — 2027
         </a>
       </div>
 

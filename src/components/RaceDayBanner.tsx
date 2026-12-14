@@ -51,7 +51,7 @@ const RaceDayBanner = () => {
           <p className="flex items-start gap-2 font-head text-[0.78rem] md:text-[0.85rem] font-bold tracking-[0.04em] leading-snug">
             <CalendarDays className="w-4 h-4 shrink-0 mt-0.5" />
             <span>
-              Race Day: Sunday, 13 December 2026 · Chicalim Panchayat Ground
+              Race Day: Sunday, 12 December 2027 · Chicalim Panchayat Ground
             </span>
           </p>
           <p className="flex items-start gap-2 text-[0.8rem] md:text-[0.9rem] font-semibold leading-snug">
