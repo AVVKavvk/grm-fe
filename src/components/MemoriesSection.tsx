@@ -321,7 +321,7 @@ const MemoriesSection = () => {
               fontWeight: 300,
             }}
           >
-            Relive the incredible moments from 15 years of the Goa River
+            Relive the incredible moments from 16 years of the Goa River
             Marathon
           </p>
         </div>
@@ -361,12 +361,6 @@ const MemoriesSection = () => {
             >
               <li>Click the button below to visit the photo portal</li>
               <li>
-                Select{" "}
-                <strong style={{ color: "#FFFFFF", fontWeight: 600 }}>
-                  SKF Goa River Marathon 2025
-                </strong>
-              </li>
-              <li>
                 Search by your{" "}
                 <strong style={{ color: "#FFFFFF", fontWeight: 600 }}>
                   Bib Number
@@ -382,7 +376,7 @@ const MemoriesSection = () => {
 
           {/* CTA Button */}
           <a
-            href="https://ifinish.in/photos/searchPhotos"
+            href="https://ifinish.in/photos/SKF-GOA-RIVER-MARATHON-2026"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block font-bold text-lg px-8 py-4 rounded-full transition-all duration-200 hover:scale-105"
