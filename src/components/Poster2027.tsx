@@ -4,7 +4,7 @@ import { ArrowRight, Tag } from "lucide-react";
 const REGISTER_URL_2027 = "https://ifinish.in/running/skf_2027";
 
 const earlyBirdPrices = [
-  { dist: "5K", current: "₹800", original: "₹1,600" },
+  { dist: "5K", current: "₹800", original: "₹1,000" },
   { dist: "10K", current: "₹1,000", original: "₹2,000" },
   { dist: "21K", current: "₹1,500", original: "₹3,000" },
   { dist: "32K", current: "₹1,750", original: "₹3,500" },

@@ -9,7 +9,8 @@ const racesData = [
     unit: "Kilometres",
     name: "Fun Run",
     price: "₹800",
-    scratchedPrice: "₹1,600",
+    scratchedPrice: "₹1,000",
+    discountLabel: "20% Off",
     features: [
       "Participation Medal",
       "Event T-Shirt",
@@ -156,7 +157,7 @@ const RaceCategories = () => {
 
               {/* 50% OFF badge — always shown */}
               <div className="absolute top-[-2px] left-5 bg-[#D62828] text-white font-head text-[0.6rem] font-bold tracking-[0.1em] uppercase px-2.5 py-1 rounded-b-[6px]">
-                50% Off
+                {"discountLabel" in race && race.discountLabel ? race.discountLabel : "50% Off"}
               </div>
 
               {/* Distance & Name */}

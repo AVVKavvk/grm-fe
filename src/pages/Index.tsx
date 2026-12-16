@@ -14,12 +14,14 @@ import { TrustBar } from "@/components/TrustBar";
 import RaceCategories from "@/components/RaceCategories";
 import { HighlightsSection } from "@/components/HeighlightSection";
 import Poster2027 from "@/components/Poster2027";
+import AgePrizeBanner from "@/components/AgePrizeBanner";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background font-['Montserrat']">
       {/* Race day details removed — 2026 edition complete */}
       <Hero />
+      <AgePrizeBanner />
       <Poster2027 />
       <TrustBar />
       <RaceCategories />

@@ -163,7 +163,8 @@ const EventsSection = () => {
       startTime: "08:00 AM",
       cutOffTime: "60 Minutes",
       price: "₹800",
-      nextPrice: "₹1,600" as string | null,
+      nextPrice: "₹1,000" as string | null,
+      discountLabel: "20% Off" as string | undefined,
       participants: "Open for all",
       description: "Family-friendly run with stunning coastal views",
       isOpen: true,
@@ -302,7 +303,7 @@ const EventsSection = () => {
                       </div>
                       {event.nextPrice && (
                         <span className="inline-block bg-[#D62828] text-white font-['Montserrat'] text-[0.6rem] font-bold tracking-[0.1em] uppercase px-2 py-0.5 rounded-full leading-none">
-                          50% Off
+                          {("discountLabel" in event && event.discountLabel) ? event.discountLabel : "50% Off"}
                         </span>
                       )}
                     </div>

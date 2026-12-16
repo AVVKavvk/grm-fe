@@ -28,7 +28,7 @@ const Photos: React.FC = () => {
 
           <div className="max-w-2xl mx-auto mb-12">
             <p className="text-xl sm:text-2xl text-gray-700 leading-relaxed">
-              Relive your marathon moments! Your race photos are now available.
+              16 years of Goa River Marathon — your race photos are now available.
             </p>
           </div>
 
@@ -43,9 +43,6 @@ const Photos: React.FC = () => {
             <ol className="text-left text-gray-600 leading-relaxed space-y-2 list-decimal list-inside">
               <li>Click the button below to visit the photo portal</li>
               <li>
-                Select <strong>SKF Goa River Marathon 2025</strong>
-              </li>
-              <li>
                 Search by your <strong>Bib Number</strong> or upload a{" "}
                 <strong>selfie</strong>
               </li>
@@ -55,7 +52,7 @@ const Photos: React.FC = () => {
 
           {/* CTA Button */}
           <a
-            href="https://ifinish.in/photos/searchPhotos"
+            href="https://ifinish.in/photos/SKF-GOA-RIVER-MARATHON-2026"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block bg-gradient-to-r from-blue-600 to-orange-600 text-white font-semibold text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
